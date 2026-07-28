@@ -12,6 +12,7 @@ public class Account {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long accountId;
     private String accountNumber;
+    private String accountNumbers;
     private String customerName;
     private Double balance;
 }
